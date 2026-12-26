@@ -90,7 +90,7 @@ This project demonstrates REST API development with relational database integrat
 
 ### Author
 
-Jeevarathinam P
+Abinaya Shree C
 
 Backend Web Development Intern
 
